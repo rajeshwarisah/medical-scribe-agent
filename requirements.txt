@@ -1,0 +1,29 @@
+# Core LangGraph and LangChain dependencies
+langgraph>=0.2.0
+langchain-core>=0.3.0
+langchain-anthropic>=0.2.0
+langchain-openai>=0.2.0
+langchain-ollama>=0.1.0
+
+# Data models and validation
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+
+# Environment configuration
+python-dotenv>=1.0.0
+
+# Web UI
+streamlit>=1.39.0
+
+# Text processing and evaluation
+textstat>=0.7.3
+rouge-score>=0.1.2
+
+# Audio transcription
+openai-whisper>=20231117
+
+# Utility libraries
+numpy>=1.24.0
+
+# HTTP and API
+httpx>=0.25.0

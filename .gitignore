@@ -1,0 +1,85 @@
+# Environment variables (contains API keys and secrets)
+.env
+
+# Virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Distribution / packaging
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyCharm
+.idea/
+
+# VSCode
+.vscode/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs
+*.log
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Streamlit cache
+.streamlit/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Audio files (generated test data)
+data/audio_samples/
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.ogg
+*.wma
+*.aac
+
+# Data files (if you don't want to commit test data)
+# Uncomment if needed:
+# data/*.jsonl
+# data/*.json
